@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f2ede3">
-  <meta name="description" content="浮光 FOLIO · 山海之间 —— 一本会呼吸的电子相册。十五帧旅行影像，三段光影旅程，也可以放入属于你的照片。">
-  <title>浮光 FOLIO · 山海之间｜电子相册</title>
+  <meta name="description" content="浮光 FOLIO · 我们之间 —— 一本会呼吸的情侣纪念相册。十五帧关于我们的画面，三段心动时光，也可以放入属于你们的照片。">
+  <title>浮光 FOLIO · 我们之间｜情侣纪念相册</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141411'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23eb5a2b'/%3E%3Cpath d='M32 7v10M32 47v10M7 32h10M47 32h10M14.3 14.3l7.1 7.1M42.6 42.6l7.1 7.1M49.7 14.3l-7.1 7.1M21.4 42.6l-7.1 7.1' stroke='%23f2ede3' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add('js');</script>
@@ -47,11 +47,11 @@
     <div class="preloader__inner">
       <div class="preloader__brand">
         <span class="preloader__cn">浮光</span>
-        <span class="preloader__en">FOLIO</span>
+        <span class="preloader__en">for Us</span>
       </div>
       <div class="preloader__line"><span id="preloaderBar"></span></div>
       <div class="preloader__bottom">
-        <span>正在冲洗胶片 · DEVELOPING MEMORIES</span>
+        <span>正在冲洗我们的胶片 · DEVELOPING US</span>
         <span class="preloader__count"><i id="preloaderNum">00</i></span>
       </div>
     </div>
@@ -65,14 +65,14 @@
   <!-- ══════════════ HEADER ══════════════ -->
   <header class="site-header" id="siteHeader">
     <div class="container header__inner">
-      <a href="#cover" class="brand" aria-label="浮光相册 · 回到封面">
-        <span class="brand__mark"><svg><use href="#i-sun"></use></svg></span>
-        <span class="brand__text"><strong>浮光</strong><small>FOLIO · VOL.04</small></span>
+      <a href="#cover" class="brand" aria-label="浮光情侣相册 · 回到封面">
+        <span class="brand__mark"><svg><use href="#i-heart-fill"></use></svg></span>
+        <span class="brand__text"><strong>浮光</strong><small>FOLIO · FOR US</small></span>
       </a>
       <nav class="nav" aria-label="主导航">
         <a href="#cover" class="nav__link is-active" data-nav="cover">封面</a>
         <a href="#gallery" class="nav__link" data-nav="gallery">影集</a>
-        <a href="#journey" class="nav__link" data-nav="journey">旅程</a>
+        <a href="#journey" class="nav__link" data-nav="journey">故事</a>
         <a href="#closing" class="nav__link" data-nav="closing">尾页</a>
       </nav>
       <div class="header__tools">
@@ -81,7 +81,7 @@
           <span class="sound-btn__label">环境声</span>
         </button>
         <button class="btn btn--add" type="button" data-open-upload>
-          <svg><use href="#i-plus"></use></svg><span>放入照片</span>
+          <svg><use href="#i-plus"></use></svg><span>放入回忆</span>
         </button>
         <button class="menu-btn" id="menuToggle" type="button" aria-label="打开菜单" aria-expanded="false"><span></span><span></span></button>
       </div>
@@ -92,17 +92,17 @@
   <!-- ══════════════ MOBILE MENU ══════════════ -->
   <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
     <div class="mobile-menu__top container">
-      <span class="brand__text"><strong>浮光</strong><small>FOLIO · VOL.04</small></span>
+      <span class="brand__text"><strong>浮光</strong><small>FOLIO · FOR US</small></span>
       <button class="icon-btn icon-btn--dark" id="menuClose" type="button" aria-label="关闭菜单"><svg><use href="#i-close"></use></svg></button>
     </div>
     <nav class="mobile-menu__nav" aria-label="移动端导航">
       <a href="#cover"><span>01</span>封面<em>Cover</em></a>
       <a href="#gallery"><span>02</span>影集<em>Collection</em></a>
-      <a href="#journey"><span>03</span>旅程<em>Journey</em></a>
+      <a href="#journey"><span>03</span>故事<em>Our Story</em></a>
       <a href="#closing"><span>04</span>尾页<em>Epilogue</em></a>
     </nav>
     <div class="mobile-menu__foot container">
-      <button class="btn btn--primary" type="button" data-open-upload><svg><use href="#i-plus"></use></svg><span>把你的照片放进来</span></button>
+      <button class="btn btn--primary" type="button" data-open-upload><svg><use href="#i-plus"></use></svg><span>把我们的照片放进来</span></button>
       <button class="sound-btn sound-btn--menu" type="button" data-sound-toggle><span class="sound-btn__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>环境声</span></button>
     </div>
   </div>
@@ -112,7 +112,7 @@
     <!-- ══════════════ HERO / COVER ══════════════ -->
     <section class="hero" id="cover">
       <div class="hero__bg" aria-hidden="true">
-        <span class="hero__ghost">FOLIO</span>
+        <span class="hero__ghost">FOR US</span>
         <span class="hero__orb hero__orb--one"></span>
         <span class="hero__orb hero__orb--two"></span>
       </div>
@@ -120,24 +120,24 @@
         <div class="hero__copy">
           <div class="eyebrow hero-intro" style="--d:.05s">
             <span class="eyebrow__line"></span>
-            <span>VOL. 04</span><span class="eyebrow__dot">·</span><span>2026 旅行影像志</span>
+            <span>VOL. 04</span><span class="eyebrow__dot">·</span><span>2026 我们的影像志</span>
           </div>
-          <h1 class="hero__title" aria-label="山海之间 Between Tides and Peaks">
+          <h1 class="hero__title" aria-label="我们之间 Between You and Me">
             <span class="hero__title-row hero-intro" style="--d:.12s">
-              <span class="hero__cn">山海</span><span class="hero__cn hero__cn--outline">之间</span>
+              <span class="hero__cn">我们</span><span class="hero__cn hero__cn--outline">之间</span>
             </span>
             <span class="hero__title-row hero__title-row--latin hero-intro" style="--d:.2s">
-              <em>Between</em> <span class="hero__title-accent">Tides</span>
+              <em>Between</em> <span class="hero__title-accent">You</span>
             </span>
             <span class="hero__title-row hero__title-row--latin hero__title-row--indent hero-intro" style="--d:.28s">
-              <span class="hero__amp">&amp;</span> <em>Peaks</em>
-              <span class="hero__title-note">A VISUAL JOURNAL · 2026</span>
+              <span class="hero__amp">&amp;</span> <em>Me</em>
+              <span class="hero__title-note">A LOVE JOURNAL · 2026</span>
             </span>
           </h1>
-          <p class="hero__lead hero-intro" style="--d:.36s">把日子，过成值得翻开的风景。<br>十五帧画面，三段旅程，一个被光记住的夏天。</p>
+          <p class="hero__lead hero-intro" style="--d:.36s">把平凡的日子，过成值得翻开的风景。<br>十五帧画面，三段故事，写给「我们」。</p>
           <div class="hero__actions hero-intro" style="--d:.44s">
             <a href="#gallery" class="btn btn--primary btn--lg">
-              <span>翻开这本相册</span><svg><use href="#i-arrow-down"></use></svg>
+              <span>翻开我们的相册</span><svg><use href="#i-arrow-down"></use></svg>
             </a>
             <button class="btn btn--play" type="button" data-start-slideshow="all">
               <span class="play-circle"><svg><use href="#i-play"></use></svg></span>
@@ -146,27 +146,27 @@
           </div>
           <dl class="hero__stats hero-intro" style="--d:.52s">
             <div><dt>15</dt><dd>帧画面</dd></div>
-            <div><dt>03</dt><dd>段旅程</dd></div>
-            <div><dt>64°N</dt><dd>海岸线</dd></div>
-            <div><dt>∞</dt><dd>段回忆</dd></div>
+            <div><dt>03</dt><dd>段故事</dd></div>
+            <div><dt>02</dt><dd>两个人</dd></div>
+            <div><dt>∞</dt><dd>个日常</dd></div>
           </dl>
         </div>
 
         <div class="hero__visual">
-          <figure class="hero-card hero-card--main hero-intro-card" style="--d:.25s" data-parallax="0.025" data-cursor="view" data-open-photo="p01" role="button" tabindex="0" aria-label="打开照片：向海而行">
-            <div class="hero-card__img"><img src="assets/images/hero-main.webp" alt="身穿黄色雨衣的旅人站在黑沙滩上，凝望远处的海蚀柱与金色落日" fetchpriority="high" draggable="false"></div>
+          <figure class="hero-card hero-card--main hero-intro-card" style="--d:.25s" data-parallax="0.025" data-cursor="view" data-open-photo="p01" role="button" tabindex="0" aria-label="打开照片：身边是你">
+            <div class="hero-card__img"><img src="assets/images/hero-main.webp" alt="身穿黄色雨衣的人站在黑沙滩上，凝望远处的海蚀柱与金色落日" fetchpriority="high" draggable="false"></div>
             <figcaption class="hero-card__cap">
               <span class="hero-card__no">NO. 01</span>
-              <span class="hero-card__title">向海而行</span>
+              <span class="hero-card__title">身边是你</span>
               <span class="hero-card__loc">黑沙滩 · 18:47</span>
             </figcaption>
             <span class="hero-card__tape" aria-hidden="true"></span>
           </figure>
 
-          <figure class="hero-card hero-card--sub hero-intro-card" style="--d:.4s" data-parallax="-0.045" data-cursor="view" data-open-photo="p02" role="button" tabindex="0" aria-label="打开照片：沿海公路">
+          <figure class="hero-card hero-card--sub hero-intro-card" style="--d:.4s" data-parallax="-0.045" data-cursor="view" data-open-photo="p02" role="button" tabindex="0" aria-label="打开照片：副驾是你">
             <div class="hero-card__img"><img src="assets/images/hero-wide.webp" alt="金色黄昏下蜿蜒的海岸公路与一辆复古小车" draggable="false"></div>
             <figcaption class="hero-card__cap">
-              <span class="hero-card__title">沿海公路</span>
+              <span class="hero-card__title">副驾是你</span>
               <span class="hero-card__loc">18:42 · 一路向西</span>
             </figcaption>
           </figure>
@@ -174,21 +174,21 @@
           <div class="hero-stamp hero-intro-card" style="--d:.55s" aria-hidden="true">
             <svg viewBox="0 0 200 200" class="hero-stamp__text">
               <defs><path id="stampPath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
-              <text><textPath href="#stampPath" startOffset="0">SLOW DAYS · GOLDEN HOURS · SALT &amp; WIND · VOL. 04 · </textPath></text>
+              <text><textPath href="#stampPath" startOffset="0">TWO OF US · SLOW DAYS · GOLDEN HOURS · WITH YOU · </textPath></text>
             </svg>
             <span class="hero-stamp__core"><svg><use href="#i-arrow-down"></use></svg></span>
           </div>
 
           <div class="hero__side-note hero-intro-card" style="--d:.6s" aria-hidden="true">
-            <span>SEA SALT</span><i></i><span>WILD ROADS</span><i></i><span>GOLDEN HOURS</span>
+            <span>TWO OF US</span><i></i><span>SLOW DAYS</span><i></i><span>WITH YOU</span>
           </div>
         </div>
       </div>
 
       <div class="container hero__foot hero-intro" style="--d:.68s">
         <a href="#gallery" class="scroll-cue"><span class="scroll-cue__mouse"><i></i></span><span>SCROLL TO EXPLORE</span></a>
-        <span class="hero__foot-center">北纬 64° · 2026.06.12 — 06.20</span>
-        <span class="hero__foot-right">慢一点，光会跟上来 <svg><use href="#i-sparkle"></use></svg></span>
+        <span class="hero__foot-center">OUR TIMELINE · 2026.06.12 — 06.20</span>
+        <span class="hero__foot-right">光影很长，我们慢慢走 <svg><use href="#i-sparkle"></use></svg></span>
       </div>
     </section>
 
@@ -196,12 +196,12 @@
     <div class="marquee" aria-hidden="true">
       <div class="marquee__track" id="marqueeTrack">
         <div class="marquee__group">
-          <span>山海之间</span><svg><use href="#i-sparkle"></use></svg>
-          <span class="marquee__it">Golden Hours</span><svg><use href="#i-sparkle"></use></svg>
-          <span>潮汐与旷野</span><svg><use href="#i-sparkle"></use></svg>
+          <span>我们之间</span><svg><use href="#i-sparkle"></use></svg>
+          <span class="marquee__it">With You</span><svg><use href="#i-sparkle"></use></svg>
+          <span>初见与同行</span><svg><use href="#i-sparkle"></use></svg>
           <span class="marquee__it">Slow Days</span><svg><use href="#i-sparkle"></use></svg>
-          <span>把时光装订成册</span><svg><use href="#i-sparkle"></use></svg>
-          <span class="marquee__it">Folio 2026</span><svg><use href="#i-sparkle"></use></svg>
+          <span>把我们的时光装订成册</span><svg><use href="#i-sparkle"></use></svg>
+          <span class="marquee__it">Us · 2026</span><svg><use href="#i-sparkle"></use></svg>
         </div>
       </div>
     </div>
@@ -212,10 +212,10 @@
         <header class="section-head" data-reveal>
           <div class="section-meta"><span class="section-meta__no">01</span><span class="section-meta__line"></span><span>THE COLLECTION · 影集</span></div>
           <div class="section-head__row">
-            <h2 class="section-title">每一帧，都是<br><span class="section-title__accent">被光记住</span>的瞬间。</h2>
+            <h2 class="section-title">每一帧，都是<br><span class="section-title__accent">和你一起</span>的瞬间。</h2>
             <div class="section-head__aside">
-              <p>从清晨的雾到黄昏的海，从旷野的风到巷口的灯。点击任意画面，走进只属于你的放映厅。</p>
-              <div class="section-head__note"><span class="pulse-dot"></span> 共 <strong id="totalCount">15</strong> 帧画面 · 持续更新中</div>
+              <p>从清晨的雾到黄昏的海，从旷野的风到巷口的灯。点击任意画面，走进只属于我们的放映厅。</p>
+              <div class="section-head__note"><span class="pulse-dot"></span> 共 <strong id="totalCount">15</strong> 帧回忆 · 慢慢更新中</div>
             </div>
           </div>
         </header>
@@ -223,14 +223,14 @@
         <div class="gallery-toolbar" data-reveal>
           <div class="filters" role="tablist" aria-label="照片分类">
             <button class="filter is-active" type="button" role="tab" aria-selected="true" data-filter="all">全部 <span data-count="all">15</span></button>
-            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="tides">潮汐 <span data-count="tides">06</span></button>
-            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="wild">旷野 <span data-count="wild">04</span></button>
-            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="glow">微光 <span data-count="glow">05</span></button>
-            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="mine">我的胶卷 <span data-count="mine">00</span></button>
+            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="tides">初见 <span data-count="tides">06</span></button>
+            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="wild">同行 <span data-count="wild">04</span></button>
+            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="glow">日常 <span data-count="glow">05</span></button>
+            <button class="filter" type="button" role="tab" aria-selected="false" data-filter="mine">我们的胶卷 <span data-count="mine">00</span></button>
           </div>
           <div class="toolbar__right">
             <button class="fav-filter" id="favFilter" type="button" aria-pressed="false">
-              <svg><use href="#i-heart"></use></svg><span>只看收藏</span><em id="favCount">0</em>
+              <svg><use href="#i-heart"></use></svg><span>只看心动</span><em id="favCount">0</em>
             </button>
             <div class="view-switch" role="group" aria-label="切换视图">
               <button class="is-active" type="button" data-view="masonry" aria-label="画廊视图" title="画廊视图"><svg><use href="#i-mosaic"></use></svg></button>
@@ -244,15 +244,15 @@
           <div class="gallery-empty" id="galleryEmpty" hidden>
             <span class="gallery-empty__icon"><svg><use href="#i-image"></use></svg></span>
             <h3 id="emptyTitle">这里还是一页空白</h3>
-            <p id="emptyText">把珍藏的照片放进来，让故事从这里继续。</p>
+            <p id="emptyText">把我们的照片放进来，让故事从这里继续。</p>
             <button class="btn btn--primary" type="button" id="emptyAction"><svg><use href="#i-plus"></use></svg><span>放入第一张照片</span></button>
           </div>
         </div>
 
         <div class="gallery-foot" data-reveal>
           <span class="gallery-foot__line"></span>
-          <span>已经到底了 · 但故事还没有</span>
-          <button class="link-btn" type="button" data-open-upload>放入你的照片 <svg><use href="#i-arrow"></use></svg></button>
+          <span>已经到底了 · 但我们的故事还没有</span>
+          <button class="link-btn" type="button" data-open-upload>放入我们的照片 <svg><use href="#i-arrow"></use></svg></button>
         </div>
       </div>
     </section>
@@ -263,13 +263,13 @@
       <div class="interlude__shade" aria-hidden="true"></div>
       <div class="container interlude__content" data-reveal>
         <span class="interlude__kicker">INTERLUDE · 幕间</span>
-        <blockquote class="interlude__quote">“有些风景，<br>只有亲自走过，<em>才会相信。</em>”</blockquote>
+        <blockquote class="interlude__quote">“和你一起，<br>平凡的日子<em>也会发光。</em>”</blockquote>
         <div class="interlude__actions">
-          <button class="btn btn--glass" type="button" data-play-chapter="wild"><svg><use href="#i-play"></use></svg><span>放映《旷野》片段</span><small>4 帧 · 约 24 秒</small></button>
+          <button class="btn btn--glass" type="button" data-play-chapter="wild"><svg><use href="#i-play"></use></svg><span>放映《同行》片段</span><small>4 帧 · 约 24 秒</small></button>
           <button class="btn btn--ghost-light" type="button" data-open-photo="p10"><span>只看这张</span><svg><use href="#i-arrow"></use></svg></button>
         </div>
       </div>
-      <div class="interlude__caption"><span>FIG. 10</span><span>64°08′N · 极光之下 · 23:16</span></div>
+      <div class="interlude__caption"><span>FIG. 10</span><span>极光之下 · 有你在身边 · 23:16</span></div>
     </section>
 
     <!-- ══════════════ JOURNEY / CHAPTERS ══════════════ -->
@@ -278,17 +278,17 @@
       <div class="journey__glow journey__glow--two" aria-hidden="true"></div>
       <div class="container">
         <header class="journey__head" data-reveal>
-          <div class="section-meta section-meta--light"><span class="section-meta__no">02</span><span class="section-meta__line"></span><span>THE JOURNEY · 旅程</span></div>
+          <div class="section-meta section-meta--light"><span class="section-meta__no">02</span><span class="section-meta__line"></span><span>OUR STORY · 故事线</span></div>
           <div class="journey__head-row">
-            <h2 class="section-title section-title--light">沿着光走，<br><em>就是方向。</em></h2>
+            <h2 class="section-title section-title--light">和你一起走，<br><em>就是方向。</em></h2>
             <div class="journey__head-aside">
-              <p>八天，一千两百公里。从黑沙滩的浪声，到旷野湖面的第一缕晨雾，再到雨后巷口的一盏暖灯。我们把路线，走成了故事。</p>
+              <p>从第一次并肩看海，到说走就走的远方，再到柴米油盐的每一个傍晚。我们把日子，走成了故事。</p>
               <div class="route">
-                <div class="route__item"><span>DAY 01—03</span><strong>潮汐</strong><small>黑沙滩 · 灯塔岬 · 港湾</small></div>
+                <div class="route__item"><span>DAY 01—03</span><strong>初见</strong><small>牵手 · 看海 · 灯塔下许愿</small></div>
                 <span class="route__line"><i></i></span>
-                <div class="route__item"><span>DAY 04—05</span><strong>旷野</strong><small>雾湖 · 盘山路 · 极光</small></div>
+                <div class="route__item"><span>DAY 04—05</span><strong>同行</strong><small>自驾 · 山口 · 极光</small></div>
                 <span class="route__line"><i></i></span>
-                <div class="route__item"><span>DAY 06—08</span><strong>微光</strong><small>雨后巷 · 咖啡馆 · 码头</small></div>
+                <div class="route__item"><span>DAY 06—08</span><strong>日常</strong><small>雨巷 · 咖啡馆 · 灯下</small></div>
               </div>
             </div>
           </div>
@@ -304,13 +304,13 @@
         <div class="closing__grid">
           <div class="closing__copy">
             <div class="section-meta" data-reveal><span class="section-meta__no">03</span><span class="section-meta__line"></span><span>TO BE CONTINUED · 尾页</span></div>
-            <h2 class="section-title closing__title" data-reveal>故事还没写完，<br>下一卷，<em>由你来拍。</em></h2>
-            <p class="closing__lead" data-reveal>相册不该只属于一次旅行。把你珍藏的照片放进来，让这一页继续生长——也许是一顿晚餐、一只猫、一场雪，或某个再普通不过却舍不得忘记的下午。</p>
+            <h2 class="section-title closing__title" data-reveal>我们的故事还长，<br>下一章，<em>一起写下去。</em></h2>
+            <p class="closing__lead" data-reveal>这本相册不该只属于一次旅行。把我们珍藏的照片放进来，让它继续生长——也许是一顿晚餐、一只猫、一场雪，或某个再普通不过却舍不得忘记的傍晚。</p>
 
             <div class="upload-drop" id="closingDrop" data-reveal tabindex="0" role="button" aria-label="拖拽或点击上传照片">
               <span class="upload-drop__icon"><svg><use href="#i-upload"></use></svg></span>
               <div class="upload-drop__text">
-                <strong>拖拽照片到这里，或 <u>点击选择</u></strong>
+                <strong>拖拽我们的照片到这里，或 <u>点击选择</u></strong>
                 <small>支持 JPG / PNG / WebP / GIF · 可一次选择多张</small>
               </div>
               <span class="upload-drop__arrow"><svg><use href="#i-arrow"></use></svg></span>
@@ -323,37 +323,37 @@
               </div>
               <div class="closing__meta-item">
                 <svg><use href="#i-sparkle"></use></svg>
-                <div><strong>自动装订成册</strong><span>压缩后持久保存在你的浏览器</span></div>
+                <div><strong>自动装订成册</strong><span>压缩后持久保存在当前浏览器</span></div>
               </div>
             </div>
           </div>
 
           <div class="closing__visual" data-reveal>
-            <span class="closing__backdrop-text" aria-hidden="true">STORY</span>
-            <figure class="arch-frame" data-open-photo="p15" data-cursor="view" role="button" tabindex="0" aria-label="打开照片：把记忆摊开">
-              <img src="assets/images/still-life.webp" alt="亚麻布上摊开的旅行手账、拍立得、贝壳、胶片相机与咖啡" loading="lazy" draggable="false">
+            <span class="closing__backdrop-text" aria-hidden="true">OUR STORY</span>
+            <figure class="arch-frame" data-open-photo="p15" data-cursor="view" role="button" tabindex="0" aria-label="打开照片：把回忆摊开">
+              <img src="assets/images/still-life.webp" alt="亚麻布上摊开的手账、拍立得、贝壳、胶片相机与咖啡" loading="lazy" draggable="false">
             </figure>
             <div class="closing__badge" aria-hidden="true">
               <svg viewBox="0 0 200 200">
                 <defs><path id="closingPath" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
-                <text><textPath href="#closingPath" startOffset="0">YOUR STORY CONTINUES · ADD YOUR MOMENTS · </textPath></text>
+                <text><textPath href="#closingPath" startOffset="0">OUR STORY CONTINUES · ADD OUR MOMENTS · </textPath></text>
               </svg>
               <span><svg><use href="#i-plus"></use></svg></span>
             </div>
-            <div class="closing__caption"><span>FIG. 15</span><span>把记忆摊开 · 某个周日下午</span></div>
+            <div class="closing__caption"><span>FIG. 15</span><span>把我们的日常摊开 · 某个周日下午</span></div>
           </div>
         </div>
       </div>
 
       <footer class="site-footer">
         <div class="container footer__inner">
-          <a href="#cover" class="brand" aria-label="浮光相册 · 回到封面">
-            <span class="brand__mark"><svg><use href="#i-sun"></use></svg></span>
-            <span class="brand__text"><strong>浮光</strong><small>FOLIO · VOL.04</small></span>
+          <a href="#cover" class="brand" aria-label="浮光情侣相册 · 回到封面">
+            <span class="brand__mark"><svg><use href="#i-heart-fill"></use></svg></span>
+            <span class="brand__text"><strong>浮光</strong><small>FOLIO · FOR US</small></span>
           </a>
-          <p class="footer__quote">用光影装订时光。<span>© 2026 浮光 FOLIO</span></p>
+          <p class="footer__quote">把「我们」，装订成册。<span>© 2026 浮光 FOLIO · LOVE EDITION</span></p>
           <div class="footer__links">
-            <button type="button" data-open-upload>放入照片</button>
+            <button type="button" data-open-upload>放入我们的照片</button>
             <button type="button" data-start-slideshow="all">开始放映</button>
             <a href="#cover">回到封面 <svg><use href="#i-arrow-up"></use></svg></a>
           </div>
@@ -369,9 +369,9 @@
 
     <header class="lightbox__top">
       <div class="lightbox__brand">
-        <span class="brand__mark brand__mark--sm"><svg><use href="#i-sun"></use></svg></span>
+        <span class="brand__mark brand__mark--sm"><svg><use href="#i-heart-fill"></use></svg></span>
         <span class="lightbox__counter"><strong id="lbCurrent">01</strong><i>/</i><span id="lbTotal">15</span></span>
-        <span class="lightbox__chapter" id="lbChapter">潮汐 · TIDES</span>
+        <span class="lightbox__chapter" id="lbChapter">初见 · FIRST LOOK</span>
       </div>
       <div class="lightbox__modes" role="group" aria-label="放映模式">
         <div class="lightbox__segmented">
@@ -396,9 +396,9 @@
       <div class="lightbox__caption" id="lbCaption">
         <div class="lightbox__caption-main">
           <span class="lightbox__cap-no" id="lbCapNo">01</span>
-          <div><h2 id="lbTitle">向海而行</h2><p id="lbSub">Into the Tide</p></div>
+          <div><h2 id="lbTitle">身边是你</h2><p id="lbSub">Beside You</p></div>
         </div>
-        <p class="lightbox__cap-loc" id="lbLoc">黑沙滩 · 维克 · 2026.06.12</p>
+        <p class="lightbox__cap-loc" id="lbLoc">黑沙滩 · 第一次看海 · 2026.06.12</p>
       </div>
       <div class="lightbox__zoom-hint" id="lbZoomHint">点击放大 · 方向键切换 · 空格自动放映</div>
     </div>
@@ -406,13 +406,13 @@
     <aside class="lightbox__info" id="lbInfo" aria-hidden="true">
       <button class="lightbox__info-close" type="button" id="lbInfoClose" aria-label="收起信息"><svg><use href="#i-close"></use></svg></button>
       <span class="lightbox__info-kicker">PHOTO NOTES · 画面手记</span>
-      <h2 class="lightbox__info-title" id="infoTitle">向海而行</h2>
-      <p class="lightbox__info-en" id="infoEn">Into the Tide</p>
+      <h2 class="lightbox__info-title" id="infoTitle">身边是你</h2>
+      <p class="lightbox__info-en" id="infoEn">Beside You</p>
       <p class="lightbox__info-desc" id="infoDesc"></p>
       <dl class="lightbox__info-list">
-        <div><dt>地点</dt><dd id="infoLoc">黑沙滩 · 维克</dd></div>
+        <div><dt>地点</dt><dd id="infoLoc">黑沙滩 · 第一次看海</dd></div>
         <div><dt>时间</dt><dd id="infoDate">2026.06.12 · 18:47</dd></div>
-        <div><dt>章节</dt><dd id="infoChapter">01 · 潮汐 / Tides</dd></div>
+        <div><dt>章节</dt><dd id="infoChapter">01 · 初见 / First Look</dd></div>
         <div><dt>参数</dt><dd id="infoCamera">35mm · f/2.8 · 1/250s · ISO 100</dd></div>
         <div><dt>画幅</dt><dd id="infoRatio">4 : 5</dd></div>
       </dl>
@@ -444,15 +444,15 @@
     <div class="modal__panel">
       <button class="icon-btn modal__close" type="button" data-close-upload aria-label="关闭上传窗口"><svg><use href="#i-close"></use></svg></button>
       <div class="modal__head">
-        <span class="section-meta"><span class="section-meta__line"></span><span>ADD TO THE ALBUM · 我的胶卷</span></span>
-        <h2 id="uploadTitle">把此刻，放进相册。</h2>
-        <p>选择你珍藏的照片，我们会自动压缩并只保存在你的浏览器里。</p>
+        <span class="section-meta"><span class="section-meta__line"></span><span>ADD TO OUR ALBUM · 我们的胶卷</span></span>
+        <h2 id="uploadTitle">把「我们」，放进相册。</h2>
+        <p>选择我们珍藏的照片，会自动压缩并只保存在当前浏览器里。</p>
       </div>
 
       <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="选择或拖拽照片到这里">
         <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" multiple hidden>
         <span class="dropzone__icon"><svg><use href="#i-upload"></use></svg></span>
-        <strong>拖拽照片到这里，或 <u>点击选择文件</u></strong>
+        <strong>拖拽我们的照片到这里，或 <u>点击选择文件</u></strong>
         <small>JPG · PNG · WebP · GIF · AVIF　|　一次最多 30 张</small>
         <div class="dropzone__orbs" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>

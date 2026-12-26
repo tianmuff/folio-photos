@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   浮光 FOLIO · 山海之间 — Application
+   浮光 FOLIO · 我们之间 — Application
    Zero-dependency vanilla JS. Works from file:// or any static host.
    ═══════════════════════════════════════════════════════════ */
 (() => {
@@ -48,7 +48,7 @@
   };
 
   const chapterOf = photo => {
-    if (photo && photo.custom) return { id: 'mine', no: '+', cn: '我的胶卷', en: 'My Roll', cap: 'MY ROLL' };
+    if (photo && photo.custom) return { id: 'mine', no: '+', cn: '我们的胶卷', en: 'Our Roll', cap: 'OUR ROLL' };
     return CHAPTERS.find(c => c.id === photo.chapter) || { id: photo.chapter, no: '00', cn: '影集', en: 'Album', cap: 'ALBUM' };
   };
   const findPhoto = id => state.photos.find(p => p.id === id);
@@ -235,18 +235,18 @@
     return {
       id: row.id || `u-${Date.now()}-${index}`,
       src: row.src,
-      title: row.title || `我的瞬间 ${pad2(index + 1)}`,
-      en: row.en || `My Roll · ${pad2(index + 1)}`,
+      title: row.title || `我们的瞬间 ${pad2(index + 1)}`,
+      en: row.en || `Our Roll · ${pad2(index + 1)}`,
       chapter,
-      location: row.location || '我的胶卷',
+      location: row.location || '我们的胶卷',
       date: row.date || formatDate(new Date(row.createdAt || Date.now())),
       time: row.time || '',
       ratio,
       cardRatio: row.cardRatio || clamp(ratio, 0.68, 1.62),
       ratioLabel: row.ratioLabel || aspectLabel(row.width || 3, row.height || 2),
       camera: row.camera || '本地照片 · 已压缩存储',
-      alt: row.alt || `我的胶卷照片：${row.title || '未命名瞬间'}`,
-      desc: row.desc || '由你放入的私人记忆。愿它在这里，被好好珍藏。',
+      alt: row.alt || `我们的胶卷照片：${row.title || '未命名瞬间'}`,
+      desc: row.desc || '由我们放入的私人记忆。愿它在这里，被好好珍藏。',
       custom: true,
       createdAt: row.createdAt || Date.now()
     };
@@ -315,7 +315,7 @@
     card.innerHTML = `
       <div class="photo-card__media" style="--ratio:${photo.cardRatio || clamp(photo.ratio || 1.5, 0.68, 1.62)}">
         <img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.alt)}" loading="${index < 4 ? 'eager' : 'lazy'}" decoding="async" draggable="false">
-        <span class="photo-card__badge">${photo.custom ? 'MY ROLL' : escapeHtml(`${ch.no} / ${ch.en}`)}</span>
+        <span class="photo-card__badge">${photo.custom ? 'OUR ROLL' : escapeHtml(`${ch.no} / ${ch.en}`)}</span>
         <span class="photo-card__hint"><svg><use href="#i-expand"></use></svg>点击查看</span>
         <button class="photo-card__open" type="button" data-open-card="${escapeHtml(photo.id)}" aria-label="查看照片：${escapeHtml(photo.title)}"><span class="sr-only">查看照片：${escapeHtml(photo.title)}</span></button>
         <button class="photo-card__fav${fav ? ' is-fav' : ''}" type="button" data-fav="${escapeHtml(photo.id)}" aria-label="${fav ? '取消收藏' : '收藏'}《${escapeHtml(photo.title)}》" aria-pressed="${fav}">
@@ -341,23 +341,23 @@
     const mineCount = state.photos.filter(p => p.custom).length;
     if (state.favOnly && state.favorites.size === 0) {
       state.emptyAction = 'reset';
-      emptyTitle.textContent = '还没有收藏的画面';
+      emptyTitle.textContent = '还没有心动的画面';
       emptyText.textContent = '遇到心动的瞬间，点一下右上角的小红心，它就会出现在这里。';
       emptyAction.innerHTML = '<span>看看全部照片</span><svg><use href="#i-arrow"></use></svg>';
     } else if (state.favOnly) {
       state.emptyAction = 'reset';
-      emptyTitle.textContent = '这里还没有你的收藏';
-      emptyText.textContent = '换一个分类看看，或者取消“只看收藏”，继续翻阅这本相册。';
+      emptyTitle.textContent = '这里还没有我们的收藏';
+      emptyText.textContent = '换一个分类看看，或者取消“只看心动”，继续翻阅这本相册。';
       emptyAction.innerHTML = '<span>清除筛选条件</span><svg><use href="#i-arrow"></use></svg>';
     } else if (state.filter === 'mine' && mineCount === 0) {
       state.emptyAction = 'upload';
       emptyTitle.textContent = '这里还是一页空白';
-      emptyText.textContent = '把珍藏的照片放进来，让故事从这里继续。';
+      emptyText.textContent = '把我们的照片放进来，让故事从这里继续。';
       emptyAction.innerHTML = '<svg><use href="#i-plus"></use></svg><span>放入第一张照片</span>';
     } else {
       state.emptyAction = 'reset';
       emptyTitle.textContent = '这一页暂时空着';
-      emptyText.textContent = '换一个分类看看，或者把你的照片放进来。';
+      emptyText.textContent = '换一个分类看看，或者把我们的照片放进来。';
       emptyAction.innerHTML = '<span>查看全部照片</span><svg><use href="#i-arrow"></use></svg>';
     }
   }
@@ -1160,7 +1160,7 @@
     const ch = chapterOf(photo);
     lbCurrent.textContent = pad2(lb.index + 1);
     lbTotal.textContent = pad2(lb.list.length);
-    lbChapter.textContent = photo.custom ? '我的胶卷 · MY ROLL' : `${ch.cn} · ${ch.en.toUpperCase()}`;
+    lbChapter.textContent = photo.custom ? '我们的胶卷 · OUR ROLL' : `${ch.cn} · ${ch.en.toUpperCase()}`;
 
     lbCapNo.textContent = pad2(lb.index + 1);
     lbTitle.textContent = photo.title;
@@ -1172,7 +1172,7 @@
     infoDesc.textContent = photo.desc || '';
     infoLoc.textContent = photo.location || '—';
     infoDate.textContent = [photo.date, photo.time].filter(Boolean).join(' · ') || '—';
-    infoChapter.textContent = photo.custom ? '我的胶卷 / My Roll' : `${ch.no} · ${ch.cn} / ${ch.en}`;
+    infoChapter.textContent = photo.custom ? '我们的胶卷 / Our Roll' : `${ch.no} · ${ch.cn} / ${ch.en}`;
     infoCamera.textContent = photo.camera || '—';
     infoRatio.textContent = photo.ratioLabel || '—';
     infoRemove.hidden = !photo.custom;
@@ -1619,7 +1619,7 @@
   function cleanTitle(filename, index) {
     const base = String(filename || '').replace(/\.[^.]+$/, '').replace(/[_]+/g, ' ').trim();
     const generic = /^(img|dsc|dscn|pxl|photo|image|pic|screenshot|mmexport|wx|wechat|微信图片|截屏|屏幕截图)[\s_-]*[\d\w-]*$/i;
-    if (!base || generic.test(base)) return `我的瞬间 ${pad2(state.photos.filter(p => p.custom).length + index + 1)}`;
+    if (!base || generic.test(base)) return `我们的瞬间 ${pad2(state.photos.filter(p => p.custom).length + index + 1)}`;
     return base.length > 22 ? `${base.slice(0, 22)}…` : base;
   }
 
@@ -1651,17 +1651,17 @@
       id: `u-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
       src: dataUrl,
       title,
-      en: `My Roll · ${pad2(nth)}`,
+      en: `Our Roll · ${pad2(nth)}`,
       chapter: 'mine',
-      location: '我的胶卷',
+      location: '我们的胶卷',
       date: formatDate(mtime),
       time: '',
       ratio,
       cardRatio: clamp(ratio, 0.68, 1.62),
       ratioLabel: aspectLabel(natW, natH),
       camera: '本地照片 · 已压缩存储',
-      alt: `我的胶卷照片：${title}`,
-      desc: '由你放入的私人记忆。愿它在这里，被好好珍藏。',
+      alt: `我们的胶卷照片：${title}`,
+      desc: '由我们放入的私人记忆。愿它在这里，被好好珍藏。',
       custom: true,
       createdAt: Date.now() + index
     };
@@ -1724,7 +1724,7 @@
     closeUploadModal({ restoreFocus: false });
     if (failed > 0) showToast(`已加入 ${succeeded.length} 张 · ${failed} 张读取失败`, 3200);
     else if (persistFailed) showToast(`已加入 ${succeeded.length} 张 · 仅在本次浏览有效（本地存储不可用）`, 3600);
-    else showToast(`已把 ${succeeded.length} 张照片放进相册`, 2800);
+    else showToast(`已把 ${succeeded.length} 张照片放进我们的相册`, 2800);
 
     setTimeout(() => {
       $('#gallery').scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'start' });
@@ -1922,7 +1922,7 @@
       syncFilterUI();
       renderGallery();
       if (state.favOnly && state.favorites.size === 0) {
-        showToast('还没有收藏 · 点照片右上角的小红心即可收藏', 2800);
+        showToast('还没有心动 · 点照片右上角的小红心即可收藏', 2800);
       }
     });
 
