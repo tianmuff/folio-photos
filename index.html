@@ -171,13 +171,13 @@
             </figcaption>
           </figure>
 
-          <div class="hero-stamp hero-intro-card" style="--d:.55s" aria-hidden="true">
-            <svg viewBox="0 0 200 200" class="hero-stamp__text">
+          <a href="#gallery" class="hero-stamp hero-intro-card" style="--d:.55s" aria-label="向下翻阅，进入影集" title="向下翻阅影集">
+            <svg viewBox="0 0 200 200" class="hero-stamp__text" aria-hidden="true">
               <defs><path id="stampPath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
               <text><textPath href="#stampPath" startOffset="0">TWO OF US · SLOW DAYS · GOLDEN HOURS · WITH YOU · </textPath></text>
             </svg>
-            <span class="hero-stamp__core"><svg><use href="#i-arrow-down"></use></svg></span>
-          </div>
+            <span class="hero-stamp__core" aria-hidden="true"><svg><use href="#i-arrow-down"></use></svg></span>
+          </a>
 
           <div class="hero__side-note hero-intro-card" style="--d:.6s" aria-hidden="true">
             <span>TWO OF US</span><i></i><span>SLOW DAYS</span><i></i><span>WITH YOU</span>
@@ -333,13 +333,13 @@
             <figure class="arch-frame" data-open-photo="p15" data-cursor="view" role="button" tabindex="0" aria-label="打开照片：把回忆摊开">
               <img src="assets/images/still-life.webp" alt="亚麻布上摊开的手账、拍立得、贝壳、胶片相机与咖啡" loading="lazy" draggable="false">
             </figure>
-            <div class="closing__badge" aria-hidden="true">
-              <svg viewBox="0 0 200 200">
+            <button class="closing__badge" type="button" data-open-upload aria-label="放入我们的照片" title="放入我们的照片">
+              <svg viewBox="0 0 200 200" aria-hidden="true">
                 <defs><path id="closingPath" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
                 <text><textPath href="#closingPath" startOffset="0">OUR STORY CONTINUES · ADD OUR MOMENTS · </textPath></text>
               </svg>
-              <span><svg><use href="#i-plus"></use></svg></span>
-            </div>
+              <span aria-hidden="true"><svg><use href="#i-plus"></use></svg></span>
+            </button>
             <div class="closing__caption"><span>FIG. 15</span><span>把我们的日常摊开 · 某个周日下午</span></div>
           </div>
         </div>
