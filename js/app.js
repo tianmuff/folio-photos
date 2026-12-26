@@ -131,8 +131,6 @@
   const lbNextBottom = $('#lbNextBottom');
   const toastEl = $('#toast');
   const toastText = $('#toastText');
-  const cursorDot = $('#cursorDot');
-  const cursorRing = $('#cursorRing');
 
   /* ───────────── 2. Toast ───────────── */
   let toastTimer = 0;
@@ -711,47 +709,8 @@
     });
   }
 
-  /* ───────────── 11. Custom Cursor ───────────── */
-  function initCursor() {
-    if (!finePointer || prefersReduced || !cursorDot || !cursorRing) return;
-    const html = document.documentElement;
-    html.classList.add('has-cursor');
-    let mx = window.innerWidth / 2, my = window.innerHeight / 2;
-    let rx = mx, ry = my;
-    let rafId = 0;
-    let visible = false;
-
-    const render = () => {
-      rx += (mx - rx) * 0.2;
-      ry += (my - ry) * 0.2;
-      cursorDot.style.transform = `translate3d(${mx}px, ${my}px, 0)`;
-      cursorRing.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
-      rafId = requestAnimationFrame(render);
-    };
-
-    const viewSelector = '.hero-card, .photo-card__media, .chapter__main, .chapter__sub, .arch-frame, [data-cursor="view"]';
-    window.addEventListener('pointermove', e => {
-      if (e.pointerType !== 'mouse') return;
-      mx = e.clientX; my = e.clientY;
-      if (!visible) { visible = true; rx = mx; ry = my; }
-      if (!rafId) rafId = requestAnimationFrame(render);
-      const target = e.target instanceof Element ? e.target : null;
-      const isView = !!(target && target.closest(viewSelector) && !target.closest('.photo-card__fav'));
-      html.classList.toggle('cursor-active', isView);
-    }, { passive: true });
-
-    document.addEventListener('pointerleave', () => {
-      visible = false;
-      cancelAnimationFrame(rafId);
-      rafId = 0;
-      cursorDot.style.opacity = '0';
-      cursorRing.style.opacity = '0';
-    });
-    document.addEventListener('pointerenter', () => {
-      cursorDot.style.opacity = '';
-      cursorRing.style.opacity = '';
-    });
-  }
+  /* ───────────── 11. Custom Cursor (disabled: keep native cursor visible) ───────────── */
+  function initCursor() { /* native system cursor is always shown */ }
 
   /* ───────────── 12. Ambient Sound (Web Audio synthesis) ───────────── */
   const Ambient = (() => {

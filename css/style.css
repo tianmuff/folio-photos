@@ -344,57 +344,7 @@ body.is-loaded .preloader { transform: translateY(-101%); visibility: hidden; po
   mix-blend-mode: overlay;
 }
 
-.cursor-dot, .cursor-ring {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 10045;
-  pointer-events: none;
-  opacity: 0;
-  mix-blend-mode: difference;
-  will-change: transform;
-}
-.cursor-dot {
-  width: 6px;
-  height: 6px;
-  margin: -3px 0 0 -3px;
-  border-radius: 50%;
-  background: #fff;
-  transition: opacity .25s ease, width .25s ease, height .25s ease, margin .25s ease;
-}
-.cursor-ring {
-  display: grid;
-  place-items: center;
-  width: 38px;
-  height: 38px;
-  margin: -19px 0 0 -19px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, .85);
-  transition: opacity .25s ease, width .45s var(--ease), height .45s var(--ease), margin .45s var(--ease), background .35s ease;
-}
-.cursor-ring span {
-  font-family: var(--font-cond);
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: .16em;
-  color: #000;
-  opacity: 0;
-  transform: scale(.7);
-  transition: opacity .25s ease, transform .35s var(--ease);
-}
-html.has-cursor .cursor-dot,
-html.has-cursor .cursor-ring { opacity: 1; }
-html.has-cursor,
-html.has-cursor * { cursor: none !important; }
-html.has-cursor.cursor-active .cursor-ring {
-  width: 74px;
-  height: 74px;
-  margin: -37px 0 0 -37px;
-  background: rgba(255, 255, 255, .94);
-  border-color: transparent;
-}
-html.has-cursor.cursor-active .cursor-ring span { opacity: 1; transform: none; }
-html.has-cursor.cursor-active .cursor-dot { opacity: 0; }
+.cursor-dot, .cursor-ring { display: none; }
 
 /* ───────────── 4. Header & Navigation ───────────── */
 .site-header {
@@ -1997,7 +1947,6 @@ body.is-loaded .hero-intro { opacity: 1; translate: 0 0; }
 .lightbox.is-playing .lightbox__cap-loc { margin: 0; text-align: center; white-space: normal; }
 .lightbox.is-playing .lightbox__stage { padding-bottom: 180px; }
 
-.lightbox.is-playing.is-idle { cursor: none; }
 .lightbox.is-playing.is-idle .lightbox__top,
 .lightbox.is-playing.is-idle .lightbox__caption,
 .lightbox.is-playing.is-idle .lightbox__progress { opacity: 0; pointer-events: none; }
